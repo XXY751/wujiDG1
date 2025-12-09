@@ -1,0 +1,22 @@
+{
+  "datasets": [
+    "ABC",
+    "CCSHS",
+    "CFS",
+    "HMC",
+    "ISRUC",
+    "MESA",
+    "MROS1",
+    "MROS2",
+    "P2018",
+    "SHHS1",
+    "sleep-edfx"
+  ],
+  "n_clusters": 8,
+  "feature_dim": 6,
+  "center_shape": [
+    8,
+    6
+  ],
+  "description": "Multi-core accelerated clustering"
+}
